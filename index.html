@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taikhum's Waffle Cafe | Fresh Waffles & Happy Bites</title>
+    <meta name="description"
+        content="Welcome to Taikhum's Waffle Cafe, where we serve handcrafted Belgian waffles and fluffy pancakes in a cozy atmosphere.">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Taikhum's Waffle Cafe</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div style="display: flex; gap: 15px; align-items: center;">
+            <button id="theme-toggle" class="btn"
+                style="padding: 8px; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--accent); color: var(--primary); cursor: pointer; border: none;">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </button>
+            <a href="#contact" class="btn btn-primary">Visit Us</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Fresh Waffles.<br>Happy Bites.</h1>
+                <p>Experience the ultimate dessert comfort with our handcrafted, golden waffles and fluffy buttermilk
+                    pancakes, made fresh every single day.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">Order Now</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="/assets/hero_waffle.png" alt="Fresh Belgian Waffles with maple syrup" id="hero-img">
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="section-title">Our Sweet Menu</h2>
+            <div class="menu-grid">
+                <!-- Classic -->
+                <div class="menu-card">
+                    <h3>Classic Waffles</h3>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Belgian Classic</h4>
+                            <p>Authentic pearl sugar waffle</p>
+                        </div>
+                        <span class="price">₹180</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Golden Butter</h4>
+                            <p>Topped with premium whipped butter</p>
+                        </div>
+                        <span class="price">₹150</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Honey Glaze</h4>
+                            <p>Drizzled with organic wild honey</p>
+                        </div>
+                        <span class="price">₹170</span>
+                    </div>
+                </div>
+
+                <!-- Chocolate -->
+                <div class="menu-card">
+                    <h3>Chocolate Love</h3>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Dark Fantasy</h4>
+                            <p>Intense dark chocolate ganache</p>
+                        </div>
+                        <span class="price">₹220</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Nutella Dream</h4>
+                            <p>Lush Nutella with crushed hazelnuts</p>
+                        </div>
+                        <span class="price">₹250</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Choco Chip Crunch</h4>
+                            <p>Loaded with triple chocolate chips</p>
+                        </div>
+                        <span class="price">₹200</span>
+                    </div>
+                </div>
+
+                <!-- Fruity -->
+                <div class="menu-card">
+                    <h3>Fruity Bliss</h3>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Strawberry Fields</h4>
+                            <p>Fresh sliced strawberries & cream</p>
+                        </div>
+                        <span class="price">₹240</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Blueberry Hill</h4>
+                            <p>Wild blueberry compote topping</p>
+                        </div>
+                        <span class="price">₹240</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Banana Caramel</h4>
+                            <p>Caramelized bananas & toffee</p>
+                        </div>
+                        <span class="price">₹210</span>
+                    </div>
+                </div>
+
+                <!-- Pancakes -->
+                <div class="menu-card">
+                    <h3>Pancakes Stack</h3>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Classic Buttermilk</h4>
+                            <p>The original fluffiness</p>
+                        </div>
+                        <span class="price">₹190</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Choco Overload</h4>
+                            <p>Chocolate batter & chips</p>
+                        </div>
+                        <span class="price">₹230</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Berry Fluff</h4>
+                            <p>Stacked with mixed berries</p>
+                        </div>
+                        <span class="price">₹250</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2 class="section-title">Visual Cravings</h2>
+            <div class="gallery-grid">
+                <img src="/assets/hero_waffle.png" alt="Gallery item">
+                <img src="/assets/chocolate_waffle.png" alt="Gallery item">
+                <img src="/assets/pancakes_stack.png" alt="Gallery item">
+                <img src="/assets/cafe_interior.png" alt="Gallery item">
+            </div>
+        </section>
+
+        <section id="about"
+            style="text-align: center; background: var(--card-bg, var(--white)); border-radius: 40px; margin-top: 50px; transition: background 0.3s;">
+            <h2 class="section-title">Our Story</h2>
+            <p style="max-width: 800px; margin: 0 auto 40px; font-size: 1.2rem;">
+                Starting as a small neighborhood corner in Pune, Taikhum's Waffle Cafe was born from a simple passion:
+                creating the perfect crisp-on-the-outside, fluffy-on-the-inside waffle. We source our flour and syrup
+                locally, ensuring every bite is a celebration of quality and warmth.
+            </p>
+            <img src="./public/assets/cafe_interior.png" alt="Our Café"
+                style="width: 100%; border-radius: 20px; max-height: 500px; object-fit: cover;">
+        </section>
+
+        <section id="contact">
+            <div class="contact-info">
+                <h2>Visit Us</h2>
+                <p style="margin-bottom: 30px;">Drop by for a warm bite and a cozy chat.</p>
+                <div style="margin-bottom: 20px;">
+                    <strong>Address:</strong><br>
+                    24 Maple Street, Camp Area,<br>
+                    Pune, Maharashtra, India
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <strong>Phone:</strong> +91 98765 43210
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <strong>Email:</strong> hello@wafflecorner.com
+                </div>
+                <div class="hero-btns" style="margin-top: 30px;">
+                    <a href="#" class="btn btn-primary">Book a Table</a>
+                </div>
+            </div>
+            <div class="map-placeholder">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121059.0344739699!2d73.79292671912836!3d18.52489042217646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43100c34f33d!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                    loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        style="background: var(--footer-bg, var(--primary)); color: var(--footer-text, var(--white)); padding: 50px 5% 20px; text-align: center; transition: all 0.3s;">
+        <div style="margin-bottom: 30px;">
+            <div class="logo" style="color: var(--footer-text, var(--white)); margin-bottom: 10px;">Taikhum's Waffle
+                Cafe</div>
+            <p>Spreading sweetness, one waffle at a time.</p>
+        </div>
+        <div style="margin-bottom: 30px;">
+            <strong>Opening Hours:</strong><br>
+            Mon - Fri: 8:00 AM - 10:00 PM<br>
+            Sat - Sun: 9:00 AM - 11:30 PM
+        </div>
+        <p style="font-size: 0.8rem; opacity: 0.6; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+            &copy; 2026 Taikhum's Waffle Cafe. All rights reserved.
+        </p>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
